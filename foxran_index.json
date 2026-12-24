@@ -38,5 +38,11 @@
         "git_url": "https://github.com/Ainierheokami/foxran-plugin-terminal.git",
         "branch": "master",
         "review_status": "approved"
+    },
+    {
+        "type": "skill",
+        "git_url": "https://github.com/Ainierheokami/foxran-skills.git",
+        "branch": "main",
+        "review_status": "approved"
     }
 ]
